@@ -1,4 +1,4 @@
-# DailyPosts
+# [DailyPosts](https://yuminnk-devlog.vercel.app/github-actions%E6%B4%BB%E7%94%A8%E8%87%AA%E5%88%86%E5%A0%B1%E5%91%8A)
 
 DailyPosts는 Github Actions를 활용하여 개인 기술 블로그에 있는 포스트를 매일 3개씩 랜덤으로 골라 Github의 README.md를 업데이트해주는 프로젝트입니다.
 
