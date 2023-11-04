@@ -1,6 +1,6 @@
-# DailyPosts
+# 3-AD
 
-`DailyPosts`は`Github Actions`を活用して個人技術ブログにあるポストを毎日3つずつランダムに選んでGithubのREADME.mdを更新してくれるプロジェクトです。
+`3-AD`は`Github Actions`を活用して個人技術ブログにあるポストを毎日3つずつランダムに選んでGithubのREADME.mdを更新してくれるプロジェクトです。
 
 ## 機能
 - 毎日3つのブログポストをランダムに選定
