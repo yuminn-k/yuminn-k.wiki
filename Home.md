@@ -6,6 +6,11 @@
 - 毎日3つのブログポストをランダムに選定
 - 選定されたブログポストをGithubのREADME.mdに更新
 
+## 構造
+<p align="center">
+<img width="888" alt="스크린샷 2023-11-21 오전 11 32 12" src="https://github.com/yuminn-k/yuminn-k/assets/55650732/3623d25b-409a-4508-8411-077e69632e36">
+</p>
+
 ## 使用方法
 1. `.github/workflows/get_post.yml`を自分のリポジトリに追加します。
 2. `blog_posts_scraper.py`と`update_readme.py`を自分のリポジトリに追加します。
